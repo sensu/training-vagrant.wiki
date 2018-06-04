@@ -47,7 +47,7 @@ So in the two examples above, you can see that we've got checks that provide out
 
 Let's change the example. Let's say that your company is head over heels for [InfluxDB][3]. They use it for visualizing and storing all of the company time series data, and that's all there will be. Well, the checks you've implemented in Sensu output data in Graphite Plaintext. How do you get the data into a format that InfluxDB can understand? Mutators!
 
-![mutators-meme](https://imgflip.com/i/292zls.jpg)
+![mutators-meme](https://i.imgflip.com/292zls.jpg)
 
 
 
