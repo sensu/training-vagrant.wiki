@@ -1,4 +1,5 @@
-### Sensu Basics
+# Sensu Basics
+
 * Just downloading Sensu won't make it work. It does require a minimal config (done via the script here in the repo) before it'll work.
 * All of Sensu's configs live in `/etc/sensu/conf.d`. The main config is `/etc/sensu/config.json`.
   * Anything that ends in `.json` and is in `/etc/sensu/conf.d` will be loaded when Sensu starts. 

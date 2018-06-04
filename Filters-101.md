@@ -1,8 +1,8 @@
-## Filter Basics 
+# Filter Basics 
 
 No one likes getting woken up at 3am over an alert that turns out has nothing to do with them, or over a known issue. This is where Sensus filters come in. Filters are designed so that teams (or individuals) don't suffer through alert fatigue and only receive meaningful and actionable alerts. Let's take a look at filters, the second building block in a Sensu deployment.
 
-```
+```json
 {
   "filters": {
     "production": {
@@ -31,7 +31,7 @@ So what can we do for a 101 filter? In our case, we're going to write a filter t
 
 So let's get cranking. Take a moment and _**write out**_ the following filter definition. For the sake of our 101 article, let's make sure that it lives at `/etc/sensu/conf.d/filters/filter_resolve.json`. By the time you're done, it should look like:
 
-```
+```json
 {
   "filters": {
     "filter_resolve": {
@@ -43,6 +43,7 @@ So let's get cranking. Take a moment and _**write out**_ the following filter de
   }
 }
 ```
+
 Woot! You've done it! Congratulations. Now, for that filter to take effect _**you must restart the sensu-server process**_. Don't forget that. Every time a change is made, you have to restart the server process (the caveat here being that if you're doing a standalone check, you restart the client process). Do you feel the burn yet?
 
 ![typing-furiously](https://media1.tenor.com/images/c517504fcfed1909b215aa0e38e92b6f/tenor.gif?itemid=3512096)
